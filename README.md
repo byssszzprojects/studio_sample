@@ -25,6 +25,43 @@ npm run preview  # http://127.0.0.1:4173
 
 Requires Node 18+.
 
+### Sample content guard
+
+`npm run build` runs `scripts/publish-guard.mjs`. It stops the build while any
+`"sample": true` flag or `[TODO: ...]` string is left in `src/content`.
+
+A demo build is allowed with the environment variable `ALLOW_SAMPLE=1`:
+
+```bash
+ALLOW_SAMPLE=1 npm run build
+```
+
+The guard prints the value it received, for example
+`publish-guard: ALLOW_SAMPLE="1" -> accepted`, so the build log shows what the
+CI runner passed. Values `1`, `true`, `yes` and `on` are accepted. Any other
+value, or no variable, keeps the build blocked.
+
+On Cloudflare the variable must exist **when the build runs**, not only at
+runtime. Add it to the build configuration (see below), then start a new build.
+
+---
+
+## Deploy to Cloudflare
+
+Worker with static assets, or Pages:
+
+| Setting | Value |
+| --- | --- |
+| Build command | `npm run build` |
+| Output directory | `dist` |
+| Build variable | `ALLOW_SAMPLE` = `1` (demo only) |
+
+- Pages: **Settings → Variables and secrets**, then choose the **Production**
+target. These variables are used by the build.
+- Workers Builds: **Settings → Build → Build variables and secrets**. Runtime
+variables under **Settings → Variables and Secrets** are not given to the build.
+- A variable change does not rebuild the site. Trigger a new build.
+
 ---
 
 ## Stack
