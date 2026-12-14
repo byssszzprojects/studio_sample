@@ -1,0 +1,22 @@
+{
+  "sample": true,
+  "issue": {
+    "number": "01",
+    "season": "",
+    "year": "2026",
+    "price": "",
+    "title": "Journal",
+    "intro": "",
+    "coverQuote": "",
+    "editorNote": "",
+    "coverFile": "fashion-09"
+  },
+  "groups": [
+    { "label": "Portrait", "cover": "portrait-01" },
+    { "label": "Fashion", "cover": "fashion-09" },
+    { "label": "Street", "cover": "street-13" },
+    { "label": "Architecture", "cover": "architecture-16" },
+    { "label": "Landscape", "cover": "travel-19" },
+    { "label": "Still life", "cover": "still-22" }
+  ]
+}

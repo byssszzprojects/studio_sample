@@ -1,0 +1,47 @@
+{
+  "sample": true,
+  "hello": "Photographer in Port Calder. Portraits, editorial and small commercial jobs.",
+  "headingLine1": "Ana Marek",
+  "headingLine2": "Photographer",
+  "bio": [
+    "[TODO: your story, in your words]"
+  ],
+  "approach": [
+    "Before a shoot we talk on the phone or by email. I ask what the pictures are for and where they'll be used. On the day I keep the setup simple, usually one window or one light. You get 20 edited photos within 7 days."
+  ],
+  "contact": [
+    "14 Marlow Lane, Harbour Quarter",
+    "Port Calder 40117",
+    "ana@example.com",
+    "+1 555 0142",
+    "Open Monday to Friday, 9:30 to 17:30. Please book ahead."
+  ],
+  "faq": [
+    {
+      "q": "How much does it cost?",
+      "a": "Portraits start at $180. Editorial and brand jobs are priced by the day, from $650. I'll send a quote after we talk."
+    },
+    {
+      "q": "How long until I get the photos?",
+      "a": "About 7 days. Rush jobs take 2 days and cost 30% more."
+    },
+    {
+      "q": "Do you travel?",
+      "a": "Yes, within 40 km of Port Calder. Beyond that, travel costs are added to the quote."
+    },
+    {
+      "q": "Can I use the photos anywhere?",
+      "a": "You can use them on your website and social media. Anything else, like print ads, needs a licence. I'll explain it in the quote."
+    },
+    {
+      "q": "What if it rains?",
+      "a": "We move the date, or shoot indoors. Tell me early if the weather worries you."
+    }
+  ],
+  "quote": "",
+  "quoteAttribution": "Ana Marek",
+  "rosterBlurb": "[TODO: who is on the roster, or leave empty]",
+  "artists": [],
+  "based": "Port Calder",
+  "languages": ["English"]
+}

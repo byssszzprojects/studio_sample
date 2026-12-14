@@ -1,0 +1,23 @@
+{
+  "sample": true,
+  "name": "MAREK",
+  "email": "ana@example.com",
+  "phone": "+1 555 0142",
+  "addressLine1": "14 Marlow Lane",
+  "addressLine2": "Harbour Quarter, Port Calder 40117",
+  "city": "Port Calder",
+  "country": "",
+  "tagline": "Photographer in Port Calder. Portraits, editorial and small commercial jobs.",
+  "intro": "I take portraits and editorial photos in Port Calder. I shoot mostly on [TODO: camera] and sometimes on 35mm film.",
+  "founder": "Ana Marek",
+  "founded": "2013",
+  "hours": "Mon to Fri, 9:30 to 17:30",
+  "availability": "Please book ahead",
+  "workingArea": "Port Calder and up to 40 km around it",
+  "languages": ["English"],
+  "clients": [],
+  "social": [
+    { "label": "Instagram", "href": "#" },
+    { "label": "Newsletter", "href": "#" }
+  ]
+}

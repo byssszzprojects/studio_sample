@@ -1,0 +1,54 @@
+{
+  "licence": "Pexels License — free for commercial use, no attribution required.",
+  "source": "Derived from the studio library in /public/images/wall. See /public/images/CREDITS.json.",
+  "photographs": [
+    {
+      "name": "wordmark-01.webp",
+      "source": "portrait-01-1200.webp"
+    },
+    {
+      "name": "wordmark-02.webp",
+      "source": "portrait-03-1200.webp"
+    },
+    {
+      "name": "wordmark-03.webp",
+      "source": "portrait-05-1200.webp"
+    },
+    {
+      "name": "wordmark-04.webp",
+      "source": "portrait-07-1200.webp"
+    },
+    {
+      "name": "wordmark-05.webp",
+      "source": "portrait-08-1200.webp"
+    },
+    {
+      "name": "wordmark-06.webp",
+      "source": "fashion-09-1200.webp"
+    },
+    {
+      "name": "wordmark-07.webp",
+      "source": "fashion-10-1200.webp"
+    },
+    {
+      "name": "wordmark-08.webp",
+      "source": "fashion-11-1200.webp"
+    },
+    {
+      "name": "wordmark-09.webp",
+      "source": "fashion-12-1200.webp"
+    },
+    {
+      "name": "wordmark-10.webp",
+      "source": "still-23-1200.webp"
+    },
+    {
+      "name": "wordmark-11.webp",
+      "source": "still-24-1200.webp"
+    },
+    {
+      "name": "wordmark-12.webp",
+      "source": "architecture-18-1200.webp"
+    }
+  ]
+}

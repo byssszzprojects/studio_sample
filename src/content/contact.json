@@ -1,0 +1,13 @@
+{
+  "sample": true,
+  "heading": "Get in touch",
+  "lead": "Tell me what you need, where it's for and when. I reply within two days. If it's urgent, call +1 555 0142.",
+  "replyTime": "",
+  "visitNote": "Please book ahead.",
+  "availabilityNote": "",
+  "form": {
+    "labels": ["Name", "Email", "What do you need?", "Date, if you have one", "Send"],
+    "success": "Thanks. I'll write back within two days.",
+    "error": "Something went wrong. Please try again, or email ana@example.com."
+  }
+}

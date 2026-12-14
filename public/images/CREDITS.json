@@ -1,0 +1,502 @@
+{
+  "note": "Replace all placeholder photos with the studio’s own work before launch.",
+  "licence": "Pexels License — free for commercial use, no attribution required.",
+  "photographs": [
+    {
+      "file": "portrait-01",
+      "files": [
+        "portrait-01-800.webp",
+        "portrait-01-800.avif",
+        "portrait-01-1200.webp",
+        "portrait-01-1200.avif",
+        "portrait-01-1600.webp",
+        "portrait-01-1600.avif"
+      ],
+      "photographer": "Alexander Krivitskiy",
+      "source": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/grayscale-photo-of-a-beautiful-woman-6500631/",
+      "imageUrl": "https://images.pexels.com/photos/6500631/pexels-photo-6500631.jpeg",
+      "licence": "Pexels License — free for commercial use, no attribution required"
+    },
+    {
+      "file": "portrait-02",
+      "files": [
+        "portrait-02-800.webp",
+        "portrait-02-800.avif",
+        "portrait-02-1200.webp",
+        "portrait-02-1200.avif",
+        "portrait-02-1600.webp",
+        "portrait-02-1600.avif"
+      ],
+      "photographer": "Alexander Krivitskiy",
+      "source": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/grayscale-photo-of-a-woman-14862030/",
+      "imageUrl": "https://images.pexels.com/photos/14862030/pexels-photo-14862030.jpeg",
+      "licence": "Pexels License — free for commercial use, no attribution required"
+    },
+    {
+      "file": "portrait-03",
+      "files": [
+        "portrait-03-800.webp",
+        "portrait-03-800.avif",
+        "portrait-03-1200.webp",
+        "portrait-03-1200.avif",
+        "portrait-03-1600.webp",
+        "portrait-03-1600.avif"
+      ],
+      "photographer": "Delia Rayma",
+      "source": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/grayscale-photograph-of-a-woman-7699983/",
+      "imageUrl": "https://images.pexels.com/photos/7699983/pexels-photo-7699983.jpeg",
+      "licence": "Pexels License — free for commercial use, no attribution required"
+    },
+    {
+      "file": "portrait-04",
+      "files": [
+        "portrait-04-800.webp",
+        "portrait-04-800.avif",
+        "portrait-04-1200.webp",
+        "portrait-04-1200.avif",
+        "portrait-04-1600.webp",
+        "portrait-04-1600.avif"
+      ],
+      "photographer": "Anna Holodna",
+      "source": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/black-and-white-photo-of-a-young-woman-taking-a-picture-with-a-film-camera-25149741/",
+      "imageUrl": "https://images.pexels.com/photos/25149741/pexels-photo-25149741.jpeg",
+      "licence": "Pexels License — free for commercial use, no attribution required"
+    },
+    {
+      "file": "portrait-05",
+      "files": [
+        "portrait-05-800.webp",
+        "portrait-05-800.avif",
+        "portrait-05-1200.webp",
+        "portrait-05-1200.avif",
+        "portrait-05-1600.webp",
+        "portrait-05-1600.avif"
+      ],
+      "photographer": "Mert Coşkun",
+      "source": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/woman-holding-retro-camcorder-17928403/",
+      "imageUrl": "https://images.pexels.com/photos/17928403/pexels-photo-17928403.jpeg",
+      "licence": "Pexels License — free for commercial use, no attribution required"
+    },
+    {
+      "file": "portrait-06",
+      "files": [
+        "portrait-06-800.webp",
+        "portrait-06-800.avif",
+        "portrait-06-1200.webp",
+        "portrait-06-1200.avif",
+        "portrait-06-1600.webp",
+        "portrait-06-1600.avif"
+      ],
+      "photographer": "Valeria Boltneva",
+      "source": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/woman-with-camera-in-black-and-white-27517594/",
+      "imageUrl": "https://images.pexels.com/photos/27517594/pexels-photo-27517594.jpeg",
+      "licence": "Pexels License — free for commercial use, no attribution required"
+    },
+    {
+      "file": "portrait-07",
+      "files": [
+        "portrait-07-800.webp",
+        "portrait-07-800.avif",
+        "portrait-07-1200.webp",
+        "portrait-07-1200.avif",
+        "portrait-07-1600.webp",
+        "portrait-07-1600.avif"
+      ],
+      "photographer": "Hatice Baran",
+      "source": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/a-woman-is-sitting-under-a-tree-with-her-eyes-closed-28355033/",
+      "imageUrl": "https://images.pexels.com/photos/28355033/pexels-photo-28355033.jpeg",
+      "licence": "Pexels License — free for commercial use, no attribution required"
+    },
+    {
+      "file": "portrait-08",
+      "files": [
+        "portrait-08-800.webp",
+        "portrait-08-800.avif",
+        "portrait-08-1200.webp",
+        "portrait-08-1200.avif",
+        "portrait-08-1600.webp",
+        "portrait-08-1600.avif"
+      ],
+      "photographer": "Nataliya Vaitkevich",
+      "source": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/grayscale-photography-of-a-woman-in-collared-shirt-looking-at-the-camera-4456725/",
+      "imageUrl": "https://images.pexels.com/photos/4456725/pexels-photo-4456725.jpeg",
+      "licence": "Pexels License — free for commercial use, no attribution required"
+    },
+    {
+      "file": "fashion-09",
+      "files": [
+        "fashion-09-800.webp",
+        "fashion-09-800.avif",
+        "fashion-09-1200.webp",
+        "fashion-09-1200.avif",
+        "fashion-09-1600.webp",
+        "fashion-09-1600.avif"
+      ],
+      "photographer": "Esra Saltürk",
+      "source": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/fashion-model-in-red-suit-holding-magazine-outdoors-38290948/",
+      "imageUrl": "https://images.pexels.com/photos/38290948/pexels-photo-38290948.jpeg",
+      "licence": "Pexels License — free for commercial use, no attribution required"
+    },
+    {
+      "file": "fashion-10",
+      "files": [
+        "fashion-10-800.webp",
+        "fashion-10-800.avif",
+        "fashion-10-1200.webp",
+        "fashion-10-1200.avif",
+        "fashion-10-1600.webp",
+        "fashion-10-1600.avif"
+      ],
+      "photographer": "Esra Saltürk",
+      "source": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/stylish-woman-posing-with-fashion-magazine-38290951/",
+      "imageUrl": "https://images.pexels.com/photos/38290951/pexels-photo-38290951.jpeg",
+      "licence": "Pexels License — free for commercial use, no attribution required"
+    },
+    {
+      "file": "fashion-11",
+      "files": [
+        "fashion-11-800.webp",
+        "fashion-11-800.avif",
+        "fashion-11-1200.webp",
+        "fashion-11-1200.avif",
+        "fashion-11-1600.webp",
+        "fashion-11-1600.avif"
+      ],
+      "photographer": "DAVID  BARAHONA",
+      "source": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/moody-portrait-of-woman-posing-in-black-dress-34921744/",
+      "imageUrl": "https://images.pexels.com/photos/34921744/pexels-photo-34921744.jpeg",
+      "licence": "Pexels License — free for commercial use, no attribution required"
+    },
+    {
+      "file": "fashion-12",
+      "files": [
+        "fashion-12-800.webp",
+        "fashion-12-800.avif",
+        "fashion-12-1200.webp",
+        "fashion-12-1200.avif",
+        "fashion-12-1600.webp",
+        "fashion-12-1600.avif"
+      ],
+      "photographer": "Matheus Bertelli",
+      "source": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/stylish-woman-in-studio-with-red-lighting-33714925/",
+      "imageUrl": "https://images.pexels.com/photos/33714925/pexels-photo-33714925.jpeg",
+      "licence": "Pexels License — free for commercial use, no attribution required"
+    },
+    {
+      "file": "street-13",
+      "files": [
+        "street-13-800.webp",
+        "street-13-800.avif",
+        "street-13-1200.webp",
+        "street-13-1200.avif",
+        "street-13-1600.webp",
+        "street-13-1600.avif"
+      ],
+      "photographer": "cottonbro studio",
+      "source": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/gray-scale-photo-of-man-taking-a-photo-3692623/",
+      "imageUrl": "https://images.pexels.com/photos/3692623/pexels-photo-3692623.jpeg",
+      "licence": "Pexels License — free for commercial use, no attribution required"
+    },
+    {
+      "file": "street-14",
+      "files": [
+        "street-14-800.webp",
+        "street-14-800.avif",
+        "street-14-1200.webp",
+        "street-14-1200.avif",
+        "street-14-1600.webp",
+        "street-14-1600.avif"
+      ],
+      "photographer": "cottonbro studio",
+      "source": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/photo-of-man-taking-a-picture-3692618/",
+      "imageUrl": "https://images.pexels.com/photos/3692618/pexels-photo-3692618.jpeg",
+      "licence": "Pexels License — free for commercial use, no attribution required"
+    },
+    {
+      "file": "street-15",
+      "files": [
+        "street-15-800.webp",
+        "street-15-800.avif",
+        "street-15-1200.webp",
+        "street-15-1200.avif",
+        "street-15-1600.webp",
+        "street-15-1600.avif"
+      ],
+      "photographer": "WeStarMoney  Rec",
+      "source": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/film-roll-picture-of-a-sidewalk-and-city-street-10485783/",
+      "imageUrl": "https://images.pexels.com/photos/10485783/pexels-photo-10485783.jpeg",
+      "licence": "Pexels License — free for commercial use, no attribution required"
+    },
+    {
+      "file": "architecture-16",
+      "files": [
+        "architecture-16-800.webp",
+        "architecture-16-800.avif",
+        "architecture-16-1200.webp",
+        "architecture-16-1200.avif",
+        "architecture-16-1600.webp",
+        "architecture-16-1600.avif"
+      ],
+      "photographer": "Bruno Thethe",
+      "source": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/architect-architectural-design-architecture-design-2747599/",
+      "imageUrl": "https://images.pexels.com/photos/2747599/pexels-photo-2747599.jpeg",
+      "licence": "Pexels License — free for commercial use, no attribution required"
+    },
+    {
+      "file": "architecture-17",
+      "files": [
+        "architecture-17-800.webp",
+        "architecture-17-800.avif",
+        "architecture-17-1200.webp",
+        "architecture-17-1200.avif",
+        "architecture-17-1600.webp",
+        "architecture-17-1600.avif"
+      ],
+      "photographer": "Laura Tancredi",
+      "source": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/white-geometric-details-of-contemporary-building-in-daylight-7078411/",
+      "imageUrl": "https://images.pexels.com/photos/7078411/pexels-photo-7078411.jpeg",
+      "licence": "Pexels License — free for commercial use, no attribution required"
+    },
+    {
+      "file": "architecture-18",
+      "files": [
+        "architecture-18-800.webp",
+        "architecture-18-800.avif",
+        "architecture-18-1200.webp",
+        "architecture-18-1200.avif",
+        "architecture-18-1600.webp",
+        "architecture-18-1600.avif"
+      ],
+      "photographer": "Costa Karabelas",
+      "source": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/a-close-up-of-a-building-with-geometric-lines-17729218/",
+      "imageUrl": "https://images.pexels.com/photos/17729218/pexels-photo-17729218.jpeg",
+      "licence": "Pexels License — free for commercial use, no attribution required"
+    },
+    {
+      "file": "travel-19",
+      "files": [
+        "travel-19-800.webp",
+        "travel-19-800.avif",
+        "travel-19-1200.webp",
+        "travel-19-1200.avif",
+        "travel-19-1600.webp",
+        "travel-19-1600.avif"
+      ],
+      "photographer": "Cody Whear",
+      "source": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/film-photo-of-a-rocky-shore-24259690/",
+      "imageUrl": "https://images.pexels.com/photos/24259690/pexels-photo-24259690.jpeg",
+      "licence": "Pexels License — free for commercial use, no attribution required"
+    },
+    {
+      "file": "travel-20",
+      "files": [
+        "travel-20-800.webp",
+        "travel-20-800.avif",
+        "travel-20-1200.webp",
+        "travel-20-1200.avif",
+        "travel-20-1600.webp",
+        "travel-20-1600.avif"
+      ],
+      "photographer": "Bejenaru Cristian",
+      "source": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/film-photograph-of-the-beach-and-cliff-16659665/",
+      "imageUrl": "https://images.pexels.com/photos/16659665/pexels-photo-16659665.jpeg",
+      "licence": "Pexels License — free for commercial use, no attribution required"
+    },
+    {
+      "file": "travel-21",
+      "files": [
+        "travel-21-800.webp",
+        "travel-21-800.avif",
+        "travel-21-1200.webp",
+        "travel-21-1200.avif",
+        "travel-21-1600.webp",
+        "travel-21-1600.avif"
+      ],
+      "photographer": "Chris Black",
+      "source": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/hills-over-beach-on-sea-shore-17253259/",
+      "imageUrl": "https://images.pexels.com/photos/17253259/pexels-photo-17253259.jpeg",
+      "licence": "Pexels License — free for commercial use, no attribution required"
+    },
+    {
+      "file": "still-22",
+      "files": [
+        "still-22-800.webp",
+        "still-22-800.avif",
+        "still-22-1200.webp",
+        "still-22-1200.avif",
+        "still-22-1600.webp",
+        "still-22-1600.avif"
+      ],
+      "photographer": "Scarlett M",
+      "source": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/elegant-still-life-with-pumpkin-and-mushrooms-40213475/",
+      "imageUrl": "https://images.pexels.com/photos/40213475/pexels-photo-40213475.jpeg",
+      "licence": "Pexels License — free for commercial use, no attribution required"
+    },
+    {
+      "file": "still-23",
+      "files": [
+        "still-23-800.webp",
+        "still-23-800.avif",
+        "still-23-1200.webp",
+        "still-23-1200.avif",
+        "still-23-1600.webp",
+        "still-23-1600.avif"
+      ],
+      "photographer": "Valentin Ivantsov",
+      "source": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/abstract-red-wine-glass-art-with-stripes-34589779/",
+      "imageUrl": "https://images.pexels.com/photos/34589779/pexels-photo-34589779.jpeg",
+      "licence": "Pexels License — free for commercial use, no attribution required"
+    },
+    {
+      "file": "still-24",
+      "files": [
+        "still-24-800.webp",
+        "still-24-800.avif",
+        "still-24-1200.webp",
+        "still-24-1200.avif",
+        "still-24-1600.webp",
+        "still-24-1600.avif"
+      ],
+      "photographer": "Mikhail Nilov",
+      "source": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/block-and-spheres-on-a-brown-surface-7828275/",
+      "imageUrl": "https://images.pexels.com/photos/7828275/pexels-photo-7828275.jpeg",
+      "licence": "Pexels License — free for commercial use, no attribution required"
+    },
+    {
+      "file": "print-01",
+      "files": [
+        "print-01-800.webp",
+        "print-01-800.avif",
+        "print-01-1200.webp",
+        "print-01-1200.avif",
+        "print-01-1600.webp",
+        "print-01-1600.avif"
+      ],
+      "photographer": "Lucas D'Jesus",
+      "source": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/man-with-black-curly-hair-posing-in-photo-studio-11156392/",
+      "imageUrl": "https://images.pexels.com/photos/11156392/pexels-photo-11156392.jpeg",
+      "licence": "Pexels License — free for commercial use, no attribution required"
+    },
+    {
+      "file": "print-02",
+      "files": [
+        "print-02-800.webp",
+        "print-02-800.avif",
+        "print-02-1200.webp",
+        "print-02-1200.avif",
+        "print-02-1600.webp",
+        "print-02-1600.avif"
+      ],
+      "photographer": "Matheus Bertelli",
+      "source": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/model-posing-in-professional-photo-studio-setup-29708251/",
+      "imageUrl": "https://images.pexels.com/photos/29708251/pexels-photo-29708251.jpeg",
+      "licence": "Pexels License — free for commercial use, no attribution required"
+    },
+    {
+      "file": "print-03",
+      "files": [
+        "print-03-800.webp",
+        "print-03-800.avif",
+        "print-03-1200.webp",
+        "print-03-1200.avif",
+        "print-03-1600.webp",
+        "print-03-1600.avif"
+      ],
+      "photographer": "Roland DRz",
+      "source": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/portrait-of-beautiful-woman-14257415/",
+      "imageUrl": "https://images.pexels.com/photos/14257415/pexels-photo-14257415.jpeg",
+      "licence": "Pexels License — free for commercial use, no attribution required"
+    },
+    {
+      "file": "print-04",
+      "files": [
+        "print-04-800.webp",
+        "print-04-800.avif",
+        "print-04-1200.webp",
+        "print-04-1200.avif",
+        "print-04-1600.webp",
+        "print-04-1600.avif"
+      ],
+      "photographer": "Jonathan Borba",
+      "source": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/studio-shot-of-a-young-couple-embracing-20029576/",
+      "imageUrl": "https://images.pexels.com/photos/20029576/pexels-photo-20029576.jpeg",
+      "licence": "Pexels License — free for commercial use, no attribution required"
+    },
+    {
+      "file": "print-05",
+      "files": [
+        "print-05-800.webp",
+        "print-05-800.avif",
+        "print-05-1200.webp",
+        "print-05-1200.avif",
+        "print-05-1600.webp",
+        "print-05-1600.avif"
+      ],
+      "photographer": "Nataliya Vaitkevich",
+      "source": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/woman-in-black-red-and-white-floral-robe-sitting-on-chair-4772202/",
+      "imageUrl": "https://images.pexels.com/photos/4772202/pexels-photo-4772202.jpeg",
+      "licence": "Pexels License — free for commercial use, no attribution required"
+    },
+    {
+      "file": "print-06",
+      "files": [
+        "print-06-800.webp",
+        "print-06-800.avif",
+        "print-06-1200.webp",
+        "print-06-1200.avif",
+        "print-06-1600.webp",
+        "print-06-1600.avif"
+      ],
+      "photographer": "Eyüpcan Timur",
+      "source": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/a-woman-reading-a-book-in-a-black-and-white-photo-27236833/",
+      "imageUrl": "https://images.pexels.com/photos/27236833/pexels-photo-27236833.jpeg",
+      "licence": "Pexels License — free for commercial use, no attribution required"
+    },
+    {
+      "file": "print-07",
+      "files": [
+        "print-07-800.webp",
+        "print-07-800.avif",
+        "print-07-1200.webp",
+        "print-07-1200.avif",
+        "print-07-1600.webp",
+        "print-07-1600.avif"
+      ],
+      "photographer": "Luis  Erives",
+      "source": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/model-in-underwear-26274788/",
+      "imageUrl": "https://images.pexels.com/photos/26274788/pexels-photo-26274788.jpeg",
+      "licence": "Pexels License — free for commercial use, no attribution required"
+    }
+  ]
+}

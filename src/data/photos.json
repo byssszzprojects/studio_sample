@@ -1,0 +1,695 @@
+{
+  "wall": [
+    {
+      "file": "portrait-01",
+      "category": "portrait",
+      "alt": "Placeholder photograph. Replace with your own image.",
+      "ratio": "4/5",
+      "width": 1600,
+      "height": 2000,
+      "widths": {
+        "800": {
+          "width": 800,
+          "height": 1000
+        },
+        "1200": {
+          "width": 1200,
+          "height": 1500
+        },
+        "1600": {
+          "width": 1600,
+          "height": 2000
+        }
+      }
+    },
+    {
+      "file": "portrait-02",
+      "category": "portrait",
+      "alt": "Placeholder photograph. Replace with your own image.",
+      "ratio": "2/3",
+      "width": 1600,
+      "height": 2400,
+      "widths": {
+        "800": {
+          "width": 800,
+          "height": 1200
+        },
+        "1200": {
+          "width": 1200,
+          "height": 1800
+        },
+        "1600": {
+          "width": 1600,
+          "height": 2400
+        }
+      }
+    },
+    {
+      "file": "portrait-03",
+      "category": "portrait",
+      "alt": "Placeholder photograph. Replace with your own image.",
+      "ratio": "3/4",
+      "width": 1600,
+      "height": 2133,
+      "widths": {
+        "800": {
+          "width": 800,
+          "height": 1067
+        },
+        "1200": {
+          "width": 1200,
+          "height": 1600
+        },
+        "1600": {
+          "width": 1600,
+          "height": 2133
+        }
+      }
+    },
+    {
+      "file": "portrait-04",
+      "category": "portrait",
+      "alt": "Placeholder photograph. Replace with your own image.",
+      "ratio": "4/5",
+      "width": 1600,
+      "height": 2000,
+      "widths": {
+        "800": {
+          "width": 800,
+          "height": 1000
+        },
+        "1200": {
+          "width": 1200,
+          "height": 1500
+        },
+        "1600": {
+          "width": 1600,
+          "height": 2000
+        }
+      }
+    },
+    {
+      "file": "portrait-05",
+      "category": "portrait",
+      "alt": "Placeholder photograph. Replace with your own image.",
+      "ratio": "2/3",
+      "width": 1600,
+      "height": 2400,
+      "widths": {
+        "800": {
+          "width": 800,
+          "height": 1200
+        },
+        "1200": {
+          "width": 1200,
+          "height": 1800
+        },
+        "1600": {
+          "width": 1600,
+          "height": 2400
+        }
+      }
+    },
+    {
+      "file": "portrait-06",
+      "category": "portrait",
+      "alt": "Placeholder photograph. Replace with your own image.",
+      "ratio": "3/4",
+      "width": 1600,
+      "height": 2133,
+      "widths": {
+        "800": {
+          "width": 800,
+          "height": 1067
+        },
+        "1200": {
+          "width": 1200,
+          "height": 1600
+        },
+        "1600": {
+          "width": 1600,
+          "height": 2133
+        }
+      }
+    },
+    {
+      "file": "portrait-07",
+      "category": "portrait",
+      "alt": "Placeholder photograph. Replace with your own image.",
+      "ratio": "4/5",
+      "width": 1600,
+      "height": 2000,
+      "widths": {
+        "800": {
+          "width": 800,
+          "height": 1000
+        },
+        "1200": {
+          "width": 1200,
+          "height": 1500
+        },
+        "1600": {
+          "width": 1600,
+          "height": 2000
+        }
+      }
+    },
+    {
+      "file": "portrait-08",
+      "category": "portrait",
+      "alt": "Placeholder photograph. Replace with your own image.",
+      "ratio": "2/3",
+      "width": 1600,
+      "height": 2400,
+      "widths": {
+        "800": {
+          "width": 800,
+          "height": 1200
+        },
+        "1200": {
+          "width": 1200,
+          "height": 1800
+        },
+        "1600": {
+          "width": 1600,
+          "height": 2400
+        }
+      }
+    },
+    {
+      "file": "fashion-09",
+      "category": "fashion",
+      "alt": "Placeholder photograph. Replace with your own image.",
+      "ratio": "4/5",
+      "width": 1600,
+      "height": 2000,
+      "widths": {
+        "800": {
+          "width": 800,
+          "height": 1000
+        },
+        "1200": {
+          "width": 1200,
+          "height": 1500
+        },
+        "1600": {
+          "width": 1600,
+          "height": 2000
+        }
+      }
+    },
+    {
+      "file": "fashion-10",
+      "category": "fashion",
+      "alt": "Placeholder photograph. Replace with your own image.",
+      "ratio": "2/3",
+      "width": 1600,
+      "height": 2400,
+      "widths": {
+        "800": {
+          "width": 800,
+          "height": 1200
+        },
+        "1200": {
+          "width": 1200,
+          "height": 1800
+        },
+        "1600": {
+          "width": 1600,
+          "height": 2400
+        }
+      }
+    },
+    {
+      "file": "fashion-11",
+      "category": "fashion",
+      "alt": "Placeholder photograph. Replace with your own image.",
+      "ratio": "4/5",
+      "width": 1600,
+      "height": 2000,
+      "widths": {
+        "800": {
+          "width": 800,
+          "height": 1000
+        },
+        "1200": {
+          "width": 1200,
+          "height": 1500
+        },
+        "1600": {
+          "width": 1600,
+          "height": 2000
+        }
+      }
+    },
+    {
+      "file": "fashion-12",
+      "category": "fashion",
+      "alt": "Placeholder photograph. Replace with your own image.",
+      "ratio": "2/3",
+      "width": 1600,
+      "height": 2400,
+      "widths": {
+        "800": {
+          "width": 800,
+          "height": 1200
+        },
+        "1200": {
+          "width": 1200,
+          "height": 1800
+        },
+        "1600": {
+          "width": 1600,
+          "height": 2400
+        }
+      }
+    },
+    {
+      "file": "street-13",
+      "category": "street",
+      "alt": "Placeholder photograph. Replace with your own image.",
+      "ratio": "3/2",
+      "width": 1600,
+      "height": 1067,
+      "widths": {
+        "800": {
+          "width": 800,
+          "height": 533
+        },
+        "1200": {
+          "width": 1200,
+          "height": 800
+        },
+        "1600": {
+          "width": 1600,
+          "height": 1067
+        }
+      }
+    },
+    {
+      "file": "street-14",
+      "category": "street",
+      "alt": "Placeholder photograph. Replace with your own image.",
+      "ratio": "4/5",
+      "width": 1600,
+      "height": 2000,
+      "widths": {
+        "800": {
+          "width": 800,
+          "height": 1000
+        },
+        "1200": {
+          "width": 1200,
+          "height": 1500
+        },
+        "1600": {
+          "width": 1600,
+          "height": 2000
+        }
+      }
+    },
+    {
+      "file": "street-15",
+      "category": "street",
+      "alt": "Placeholder photograph. Replace with your own image.",
+      "ratio": "3/2",
+      "width": 1600,
+      "height": 1067,
+      "widths": {
+        "800": {
+          "width": 800,
+          "height": 533
+        },
+        "1200": {
+          "width": 1200,
+          "height": 800
+        },
+        "1600": {
+          "width": 1600,
+          "height": 1067
+        }
+      }
+    },
+    {
+      "file": "architecture-16",
+      "category": "architecture",
+      "alt": "Placeholder photograph. Replace with your own image.",
+      "ratio": "4/5",
+      "width": 1600,
+      "height": 2000,
+      "widths": {
+        "800": {
+          "width": 800,
+          "height": 1000
+        },
+        "1200": {
+          "width": 1200,
+          "height": 1500
+        },
+        "1600": {
+          "width": 1600,
+          "height": 2000
+        }
+      }
+    },
+    {
+      "file": "architecture-17",
+      "category": "architecture",
+      "alt": "Placeholder photograph. Replace with your own image.",
+      "ratio": "3/2",
+      "width": 1600,
+      "height": 1067,
+      "widths": {
+        "800": {
+          "width": 800,
+          "height": 533
+        },
+        "1200": {
+          "width": 1200,
+          "height": 800
+        },
+        "1600": {
+          "width": 1600,
+          "height": 1067
+        }
+      }
+    },
+    {
+      "file": "architecture-18",
+      "category": "architecture",
+      "alt": "Placeholder photograph. Replace with your own image.",
+      "ratio": "4/5",
+      "width": 1600,
+      "height": 2000,
+      "widths": {
+        "800": {
+          "width": 800,
+          "height": 1000
+        },
+        "1200": {
+          "width": 1200,
+          "height": 1500
+        },
+        "1600": {
+          "width": 1600,
+          "height": 2000
+        }
+      }
+    },
+    {
+      "file": "travel-19",
+      "category": "travel",
+      "alt": "Placeholder photograph. Replace with your own image.",
+      "ratio": "3/2",
+      "width": 1600,
+      "height": 1067,
+      "widths": {
+        "800": {
+          "width": 800,
+          "height": 533
+        },
+        "1200": {
+          "width": 1200,
+          "height": 800
+        },
+        "1600": {
+          "width": 1600,
+          "height": 1067
+        }
+      }
+    },
+    {
+      "file": "travel-20",
+      "category": "travel",
+      "alt": "Placeholder photograph. Replace with your own image.",
+      "ratio": "2/3",
+      "width": 1600,
+      "height": 2400,
+      "widths": {
+        "800": {
+          "width": 800,
+          "height": 1200
+        },
+        "1200": {
+          "width": 1200,
+          "height": 1800
+        },
+        "1600": {
+          "width": 1600,
+          "height": 2400
+        }
+      }
+    },
+    {
+      "file": "travel-21",
+      "category": "travel",
+      "alt": "Placeholder photograph. Replace with your own image.",
+      "ratio": "3/2",
+      "width": 1600,
+      "height": 1067,
+      "widths": {
+        "800": {
+          "width": 800,
+          "height": 533
+        },
+        "1200": {
+          "width": 1200,
+          "height": 800
+        },
+        "1600": {
+          "width": 1600,
+          "height": 1067
+        }
+      }
+    },
+    {
+      "file": "still-22",
+      "category": "still",
+      "alt": "Placeholder photograph. Replace with your own image.",
+      "ratio": "4/5",
+      "width": 1600,
+      "height": 2000,
+      "widths": {
+        "800": {
+          "width": 800,
+          "height": 1000
+        },
+        "1200": {
+          "width": 1200,
+          "height": 1500
+        },
+        "1600": {
+          "width": 1600,
+          "height": 2000
+        }
+      }
+    },
+    {
+      "file": "still-23",
+      "category": "still",
+      "alt": "Placeholder photograph. Replace with your own image.",
+      "ratio": "1/1",
+      "width": 1600,
+      "height": 1600,
+      "widths": {
+        "800": {
+          "width": 800,
+          "height": 800
+        },
+        "1200": {
+          "width": 1200,
+          "height": 1200
+        },
+        "1600": {
+          "width": 1600,
+          "height": 1600
+        }
+      }
+    },
+    {
+      "file": "still-24",
+      "category": "still",
+      "alt": "Placeholder photograph. Replace with your own image.",
+      "ratio": "4/5",
+      "width": 1600,
+      "height": 2000,
+      "widths": {
+        "800": {
+          "width": 800,
+          "height": 1000
+        },
+        "1200": {
+          "width": 1200,
+          "height": 1500
+        },
+        "1600": {
+          "width": 1600,
+          "height": 2000
+        }
+      }
+    }
+  ],
+  "hero": [
+    {
+      "file": "print-01",
+      "category": "hero",
+      "alt": "Placeholder photograph. Replace with your own image.",
+      "ratio": "4/5",
+      "width": 1600,
+      "height": 2000,
+      "widths": {
+        "800": {
+          "width": 800,
+          "height": 1000
+        },
+        "1200": {
+          "width": 1200,
+          "height": 1500
+        },
+        "1600": {
+          "width": 1600,
+          "height": 2000
+        }
+      },
+      "frame": "12A"
+    },
+    {
+      "file": "print-02",
+      "category": "hero",
+      "alt": "Placeholder photograph. Replace with your own image.",
+      "ratio": "4/5",
+      "width": 1600,
+      "height": 2000,
+      "widths": {
+        "800": {
+          "width": 800,
+          "height": 1000
+        },
+        "1200": {
+          "width": 1200,
+          "height": 1500
+        },
+        "1600": {
+          "width": 1600,
+          "height": 2000
+        }
+      },
+      "frame": "13"
+    },
+    {
+      "file": "print-03",
+      "category": "hero",
+      "alt": "Placeholder photograph. Replace with your own image.",
+      "ratio": "4/5",
+      "width": 1600,
+      "height": 2000,
+      "widths": {
+        "800": {
+          "width": 800,
+          "height": 1000
+        },
+        "1200": {
+          "width": 1200,
+          "height": 1500
+        },
+        "1600": {
+          "width": 1600,
+          "height": 2000
+        }
+      },
+      "frame": "13A"
+    },
+    {
+      "file": "print-04",
+      "category": "hero",
+      "alt": "Placeholder photograph. Replace with your own image.",
+      "ratio": "4/5",
+      "width": 1600,
+      "height": 2000,
+      "widths": {
+        "800": {
+          "width": 800,
+          "height": 1000
+        },
+        "1200": {
+          "width": 1200,
+          "height": 1500
+        },
+        "1600": {
+          "width": 1600,
+          "height": 2000
+        }
+      },
+      "frame": "14"
+    },
+    {
+      "file": "print-05",
+      "category": "hero",
+      "alt": "Placeholder photograph. Replace with your own image.",
+      "ratio": "4/5",
+      "width": 1600,
+      "height": 2000,
+      "widths": {
+        "800": {
+          "width": 800,
+          "height": 1000
+        },
+        "1200": {
+          "width": 1200,
+          "height": 1500
+        },
+        "1600": {
+          "width": 1600,
+          "height": 2000
+        }
+      },
+      "frame": "14A"
+    },
+    {
+      "file": "print-06",
+      "category": "hero",
+      "alt": "Placeholder photograph. Replace with your own image.",
+      "ratio": "4/5",
+      "width": 1600,
+      "height": 2000,
+      "widths": {
+        "800": {
+          "width": 800,
+          "height": 1000
+        },
+        "1200": {
+          "width": 1200,
+          "height": 1500
+        },
+        "1600": {
+          "width": 1600,
+          "height": 2000
+        }
+      },
+      "frame": "15"
+    },
+    {
+      "file": "print-07",
+      "category": "hero",
+      "alt": "Placeholder photograph. Replace with your own image.",
+      "ratio": "4/5",
+      "width": 1600,
+      "height": 2000,
+      "widths": {
+        "800": {
+          "width": 800,
+          "height": 1000
+        },
+        "1200": {
+          "width": 1200,
+          "height": 1500
+        },
+        "1600": {
+          "width": 1600,
+          "height": 2000
+        }
+      },
+      "frame": "15A"
+    }
+  ]
+}

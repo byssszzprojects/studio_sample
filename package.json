@@ -1,0 +1,38 @@
+{
+  "name": "morrow-studio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "prebuild": "node scripts/content-lint.mjs && node scripts/publish-guard.mjs",
+    "build": "vite build",
+    "lint:content": "node scripts/content-lint.mjs",
+    "content:inventory": "node scripts/content-inventory.mjs",
+    "photos": "node scripts/build-photo-library.mjs",
+    "wordmark": "node scripts/build-wordmark-pool.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@react-three/drei": "9.114.3",
+    "@react-three/fiber": "8.17.10",
+    "clsx": "2.1.1",
+    "framer-motion": "11.11.17",
+    "gsap": "3.12.5",
+    "lenis": "1.1.18",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-router-dom": "6.28.0",
+    "split-type": "0.3.4",
+    "three": "0.169.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@vitejs/plugin-react": "4.3.3",
+    "autoprefixer": "10.4.20",
+    "postcss": "8.4.49",
+    "sharp": "^0.35.5",
+    "tailwindcss": "3.4.15",
+    "vite": "5.4.11"
+  }
+}

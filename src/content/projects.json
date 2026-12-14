@@ -1,0 +1,366 @@
+{
+  "sample": true,
+  "note": "Titles and captions come from image-inventory.md and describe only what is visible in the photograph. Client, city, location, year and detail stay [TODO] until the owner supplies them.",
+  "projects": [
+    {
+      "file": "portrait-01",
+      "title": "Close-up face",
+      "caption": "A black-and-white close-up of a woman's face with long dark hair.",
+      "type": "portrait",
+      "color": "B&W",
+      "tags": [
+        "Portrait"
+      ],
+      "client": "[TODO]",
+      "city": "[TODO]",
+      "location": "[TODO]",
+      "year": "[TODO]",
+      "detail": "[TODO]"
+    },
+    {
+      "file": "portrait-02",
+      "title": "Hair across the eye",
+      "caption": "A black-and-white close-up of a woman whose dark hair falls across one eye.",
+      "type": "portrait",
+      "color": "B&W",
+      "tags": [
+        "Portrait"
+      ],
+      "client": "[TODO]",
+      "city": "[TODO]",
+      "location": "[TODO]",
+      "year": "[TODO]",
+      "detail": "[TODO]"
+    },
+    {
+      "file": "portrait-03",
+      "title": "Hair in motion",
+      "caption": "A black-and-white portrait of a person whose hair is blurred by movement.",
+      "type": "portrait",
+      "color": "B&W",
+      "tags": [
+        "Portrait"
+      ],
+      "client": "[TODO]",
+      "city": "[TODO]",
+      "location": "[TODO]",
+      "year": "[TODO]",
+      "detail": "[TODO]"
+    },
+    {
+      "file": "portrait-04",
+      "title": "Camera held up",
+      "caption": "A black-and-white photo of a woman holding a camera up to her face indoors.",
+      "type": "portrait",
+      "color": "B&W",
+      "tags": [
+        "Portrait"
+      ],
+      "client": "[TODO]",
+      "city": "[TODO]",
+      "location": "[TODO]",
+      "year": "[TODO]",
+      "detail": "[TODO]"
+    },
+    {
+      "file": "portrait-05",
+      "title": "Camera outdoors",
+      "caption": "A woman in a white shirt holds a camera to her eye outdoors, with trees behind her.",
+      "type": "portrait",
+      "color": "Colour",
+      "tags": [
+        "Portrait"
+      ],
+      "client": "[TODO]",
+      "city": "[TODO]",
+      "location": "[TODO]",
+      "year": "[TODO]",
+      "detail": "[TODO]"
+    },
+    {
+      "file": "portrait-06",
+      "title": "Old camera",
+      "caption": "A black-and-white photo of a woman holding an old camera to her face.",
+      "type": "portrait",
+      "color": "B&W",
+      "tags": [
+        "Portrait"
+      ],
+      "client": "[TODO]",
+      "city": "[TODO]",
+      "location": "[TODO]",
+      "year": "[TODO]",
+      "detail": "[TODO]"
+    },
+    {
+      "file": "portrait-07",
+      "title": "Against the tree",
+      "caption": "A black-and-white portrait of a woman with her eyes closed, leaning against a tree trunk.",
+      "type": "portrait",
+      "color": "B&W",
+      "tags": [
+        "Portrait"
+      ],
+      "client": "[TODO]",
+      "city": "[TODO]",
+      "location": "[TODO]",
+      "year": "[TODO]",
+      "detail": "[TODO]"
+    },
+    {
+      "file": "portrait-08",
+      "title": "By the window",
+      "caption": "A black-and-white portrait of a woman resting her chin on her hand by a window.",
+      "type": "portrait",
+      "color": "B&W",
+      "tags": [
+        "Portrait"
+      ],
+      "client": "[TODO]",
+      "city": "[TODO]",
+      "location": "[TODO]",
+      "year": "[TODO]",
+      "detail": "[TODO]"
+    },
+    {
+      "file": "fashion-09",
+      "title": "Red blazer",
+      "caption": "A woman in a red blazer holds a magazine beside a concrete wall.",
+      "type": "fashion",
+      "color": "Colour",
+      "tags": [
+        "Fashion"
+      ],
+      "client": "[TODO]",
+      "city": "[TODO]",
+      "location": "[TODO]",
+      "year": "[TODO]",
+      "detail": "[TODO]"
+    },
+    {
+      "file": "fashion-10",
+      "title": "Black blazer",
+      "caption": "A woman in a black blazer leans against a concrete pillar.",
+      "type": "fashion",
+      "color": "Colour",
+      "tags": [
+        "Fashion"
+      ],
+      "client": "[TODO]",
+      "city": "[TODO]",
+      "location": "[TODO]",
+      "year": "[TODO]",
+      "detail": "[TODO]"
+    },
+    {
+      "file": "fashion-11",
+      "title": "Black slip dress",
+      "caption": "A woman in a black slip dress poses against a dark grey studio wall.",
+      "type": "studio",
+      "color": "Colour",
+      "tags": [
+        "Studio"
+      ],
+      "client": "[TODO]",
+      "city": "[TODO]",
+      "location": "[TODO]",
+      "year": "[TODO]",
+      "detail": "[TODO]"
+    },
+    {
+      "file": "fashion-12",
+      "title": "Red studio",
+      "caption": "A woman in a short dark outfit stands in a red-lit studio beside a round light.",
+      "type": "fashion",
+      "color": "Colour",
+      "tags": [
+        "Fashion"
+      ],
+      "client": "[TODO]",
+      "city": "[TODO]",
+      "location": "[TODO]",
+      "year": "[TODO]",
+      "detail": "[TODO]"
+    },
+    {
+      "file": "street-13",
+      "title": "Photographer on the street",
+      "caption": "A black-and-white photo of a man in a coat holding a camera to his eye on a street.",
+      "type": "street",
+      "color": "B&W",
+      "tags": [
+        "Street"
+      ],
+      "client": "[TODO]",
+      "city": "[TODO]",
+      "location": "[TODO]",
+      "year": "[TODO]",
+      "detail": "[TODO]"
+    },
+    {
+      "file": "street-14",
+      "title": "Two with a camera",
+      "caption": "A black-and-white photo of two people standing close together outdoors, one holding a camera.",
+      "type": "street",
+      "color": "B&W",
+      "tags": [
+        "Street"
+      ],
+      "client": "[TODO]",
+      "city": "[TODO]",
+      "location": "[TODO]",
+      "year": "[TODO]",
+      "detail": "[TODO]"
+    },
+    {
+      "file": "street-15",
+      "title": "Red coat at night",
+      "caption": "A person in a red coat walks past a lit shop window at night, seen inside a film frame.",
+      "type": "street",
+      "color": "Colour",
+      "tags": [
+        "Street"
+      ],
+      "client": "[TODO]",
+      "city": "[TODO]",
+      "location": "[TODO]",
+      "year": "[TODO]",
+      "detail": "[TODO]"
+    },
+    {
+      "file": "architecture-16",
+      "title": "Concrete ramp",
+      "caption": "A black-and-white concrete building with a diagonal beam and an empty ramp.",
+      "type": "architecture",
+      "color": "B&W",
+      "tags": [
+        "Architecture"
+      ],
+      "client": "[TODO]",
+      "city": "[TODO]",
+      "location": "[TODO]",
+      "year": "[TODO]",
+      "detail": "[TODO]"
+    },
+    {
+      "file": "architecture-17",
+      "title": "White beams",
+      "caption": "White architectural beams cross in front of a white sky.",
+      "type": "architecture",
+      "color": "Colour",
+      "tags": [
+        "Architecture"
+      ],
+      "client": "[TODO]",
+      "city": "[TODO]",
+      "location": "[TODO]",
+      "year": "[TODO]",
+      "detail": "[TODO]"
+    },
+    {
+      "file": "architecture-18",
+      "title": "Angled facade",
+      "caption": "White and gold metal panels zigzag up a modern building facade.",
+      "type": "architecture",
+      "color": "Colour",
+      "tags": [
+        "Architecture"
+      ],
+      "client": "[TODO]",
+      "city": "[TODO]",
+      "location": "[TODO]",
+      "year": "[TODO]",
+      "detail": "[TODO]"
+    },
+    {
+      "file": "travel-19",
+      "title": "Rocky coastline",
+      "caption": "A rocky coastline with blue sea and sky, with a red light leak along the bottom edge.",
+      "type": "landscape",
+      "color": "Colour",
+      "tags": [
+        "Landscape"
+      ],
+      "client": "[TODO]",
+      "city": "[TODO]",
+      "location": "[TODO]",
+      "year": "[TODO]",
+      "detail": "[TODO]"
+    },
+    {
+      "file": "travel-20",
+      "title": "Low sun on the shore",
+      "caption": "A low sun over a rocky shore with grass and water.",
+      "type": "landscape",
+      "color": "Colour",
+      "tags": [
+        "Landscape"
+      ],
+      "client": "[TODO]",
+      "city": "[TODO]",
+      "location": "[TODO]",
+      "year": "[TODO]",
+      "detail": "[TODO]"
+    },
+    {
+      "file": "travel-21",
+      "title": "Wide beach",
+      "caption": "A black-and-white wide beach with dunes and sea under a cloudy sky.",
+      "type": "landscape",
+      "color": "B&W",
+      "tags": [
+        "Landscape"
+      ],
+      "client": "[TODO]",
+      "city": "[TODO]",
+      "location": "[TODO]",
+      "year": "[TODO]",
+      "detail": "[TODO]"
+    },
+    {
+      "file": "still-22",
+      "title": "Fruit and mushrooms",
+      "caption": "A dark still life of a cut pumpkin, grapes and mushrooms on a black background.",
+      "type": "studio",
+      "color": "Colour",
+      "tags": [
+        "Still life"
+      ],
+      "client": "[TODO]",
+      "city": "[TODO]",
+      "location": "[TODO]",
+      "year": "[TODO]",
+      "detail": "[TODO]"
+    },
+    {
+      "file": "still-23",
+      "title": "Four wine glasses",
+      "caption": "Four wine glasses filled with red wine stand on a striped black-and-white surface.",
+      "type": "studio",
+      "color": "Colour",
+      "tags": [
+        "Still life"
+      ],
+      "client": "[TODO]",
+      "city": "[TODO]",
+      "location": "[TODO]",
+      "year": "[TODO]",
+      "detail": "[TODO]"
+    },
+    {
+      "file": "still-24",
+      "title": "Yellow shapes",
+      "caption": "Yellow geometric shapes and an egg sit on a tan surface.",
+      "type": "studio",
+      "color": "Colour",
+      "tags": [
+        "Still life"
+      ],
+      "client": "[TODO]",
+      "city": "[TODO]",
+      "location": "[TODO]",
+      "year": "[TODO]",
+      "detail": "[TODO]"
+    }
+  ]
+}
