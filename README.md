@@ -38,8 +38,9 @@ ALLOW_SAMPLE=1 npm run build
 
 The guard prints the value it received, for example
 `publish-guard: ALLOW_SAMPLE="1" -> accepted`, so the build log shows what the
-CI runner passed. Values `1`, `true`, `yes` and `on` are accepted. Any other
-value, or no variable, keeps the build blocked.
+CI runner passed. Only `1` opens the gate. Spaces around the value are ignored.
+Any other value (`true`, `yes`, `0`), an empty value, or no variable keeps the
+build blocked.
 
 On Cloudflare the variable must exist **when the build runs**, not only at
 runtime. Add it to the build configuration (see below), then start a new build.

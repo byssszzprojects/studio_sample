@@ -10,22 +10,36 @@
  */
 import fs from 'node:fs'
 
-/* Values that turn the flag on. Anything else keeps the guard closed. */
-const TRUTHY = ['1', 'true', 'yes', 'on']
-
 /**
  * Reads a flag and reports what the build environment actually provided.
- * CI runners often add spaces, quotes or a different case, so normalize first.
+ * CI runners often add spaces around the value, so normalize first.
+ *
+ * The gate opens on "1" only. Words such as "true" or "yes" stay closed, so a
+ * stray flag in a committed .env file cannot allow a demo build.
+ *
+ * Set sensitive: true for secrets. The value is then never printed.
  */
-function readFlag(name) {
+function readFlag(name, { sensitive = false } = {}) {
   const raw = process.env[name]
-  if (raw === undefined) return { state: 'missing', value: '', on: false }
-  const value = raw.trim().replace(/^['"]|['"]$/g, '').toLowerCase()
-  if (!value) return { state: 'empty', value: '', on: false }
-  return { state: 'set', value, on: TRUTHY.includes(value) }
+  if (raw === undefined) return { state: 'missing', value: '', on: false, sensitive }
+  const value = raw.trim().replace(/^['"]|['"]$/g, '')
+  if (!value) return { state: 'empty', value: '', on: false, sensitive }
+  return { state: 'set', value, on: value === '1', sensitive }
+}
+
+/** One log line that never leaks a secret value. */
+function describeFlag(flag) {
+  const name = flag.name
+  if (flag.sensitive) {
+    return `${name} is ${flag.state === 'missing' ? 'not set' : 'set'} -> ${flag.on ? 'accepted' : 'not the accepted value'}`
+  }
+  if (flag.state === 'missing') return `${name} is not set in this environment`
+  if (flag.state === 'empty') return `${name} is set but empty`
+  return `${name}="${flag.value}" -> ${flag.on ? 'accepted' : 'not the accepted value (use 1)'}`
 }
 
 const flag = readFlag('ALLOW_SAMPLE')
+flag.name = 'ALLOW_SAMPLE'
 const allow = flag.on
 
 const dir = 'src/content'
@@ -45,14 +59,7 @@ for (const file of files) {
 }
 
 console.log(`publish-guard: ${samples} sample flag(s), ${todos} TODO string(s)`)
-
-if (flag.state === 'missing') {
-  console.log('publish-guard: ALLOW_SAMPLE is not set in this environment')
-} else if (flag.state === 'empty') {
-  console.log('publish-guard: ALLOW_SAMPLE is set but empty')
-} else {
-  console.log(`publish-guard: ALLOW_SAMPLE="${flag.value}" -> ${allow ? 'accepted' : 'not a truthy value'}`)
-}
+console.log(`publish-guard: ${describeFlag(flag)}`)
 
 for (const line of perFile) console.log(line)
 
@@ -67,7 +74,7 @@ if (allow) {
 }
 
 console.error('publish-guard: blocked. Replace the sample content, or set ALLOW_SAMPLE=1 for a demo build.')
-if (flag.state === 'missing') {
+if (flag.state !== 'set') {
   console.error(
     'publish-guard: the variable must be present when `npm run build` runs. ' +
       'For Cloudflare, add it to the build configuration (Build variables and secrets), not to runtime variables.'
